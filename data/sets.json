@@ -1,0 +1,56 @@
+{
+  "sets": [
+    {
+      "id": "basics",
+      "name": "First Signs",
+      "desc": "Six signs you will use every day.",
+      "phrases": [
+        { "id": "hello", "text": "Hello", "keys": [["hello", "hi", "hey"]] },
+        { "id": "thanks", "text": "Thank you", "keys": [["thank", "thanks"]] },
+        { "id": "please", "text": "Please", "keys": [["please"]] },
+        { "id": "yes", "text": "Yes", "keys": [["yes", "yeah"]] },
+        { "id": "no", "text": "No", "keys": [["no"]] },
+        { "id": "excuseme", "text": "Excuse me", "keys": [["excuse"]] }
+      ]
+    },
+    {
+      "id": "meet",
+      "name": "Meet Someone New",
+      "desc": "Names, hellos and friendly goodbyes.",
+      "phrases": [
+        { "id": "myname", "text": "My name is …", "demoText": "My name is", "keys": [["name"]] },
+        { "id": "whatname", "text": "What is your name?", "keys": [["what"], ["name"]] },
+        { "id": "nicemeet", "text": "Nice to meet you", "keys": [["nice"], ["meet"]] },
+        { "id": "howareyou", "text": "How are you?", "keys": [["how"], ["you"]] },
+        { "id": "imfine", "text": "I'm fine, thank you", "keys": [["fine", "good", "great", "okay", "ok"], ["thank", "thanks"]] },
+        { "id": "seeyou", "text": "See you later", "keys": [["see"], ["later"]] }
+      ]
+    },
+    {
+      "id": "help",
+      "name": "Getting Help",
+      "desc": "Ask for help, and ask someone to slow down.",
+      "phrases": [
+        { "id": "needhelp", "text": "I need help", "keys": [["need"], ["help"]] },
+        { "id": "repeat", "text": "Please repeat that", "keys": [["repeat", "again"]] },
+        { "id": "slower", "text": "Please sign slower", "keys": [["slow", "slower", "slowly"]] },
+        { "id": "restroom", "text": "Where is the restroom?", "keys": [["where"], ["restroom", "bathroom", "toilet"]] },
+        { "id": "dontunderstand", "text": "I don't understand", "keys": [["understand"], ["not", "dont", "don't"]] },
+        { "id": "whattime", "text": "What time is it?", "keys": [["what"], ["time"]] }
+      ]
+    },
+    {
+      "id": "kind",
+      "name": "Everyday Kindness",
+      "desc": "Warm words for the people around you.",
+      "phrases": [
+        { "id": "goodmorning", "text": "Good morning", "keys": [["good"], ["morning"]] },
+        { "id": "iloveyou", "text": "I love you", "keys": [["love"]] },
+        { "id": "happybirthday", "text": "Happy birthday", "keys": [["happy"], ["birthday"]] },
+        { "id": "congrats", "text": "Congratulations", "keys": [["congratulation", "congratulations", "congrats"]] },
+        { "id": "sorry", "text": "I'm sorry", "keys": [["sorry"]] },
+        { "id": "niceday", "text": "Have a nice day", "keys": [["nice", "good"], ["day"]] }
+      ]
+    }
+  ]
+}

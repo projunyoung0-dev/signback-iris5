@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SignBack — Sign it. See it understood.</title>
+  <meta name="description" content="SignBack is free ASL practice that reads your signing, not your voice. Sign an answer to the camera and get instant feedback from Sign-Speak's IRIS 5 model. No account, no sound needed.">
+  <meta name="theme-color" content="#1E46D6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231E46D6'/%3E%3Cpath d='M8 21c2.6-7.4 9.6-11.4 14.8-8.8' fill='none' stroke='%23fff' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpath d='M9.6 25c3.4-6.8 10.2-9.4 15.4-6.6' fill='none' stroke='%23fff' stroke-width='2.8' stroke-linecap='round'/%3E%3Ccircle cx='23' cy='9.6' r='2.3' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/" aria-label="SignBack home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="9" fill="currentColor"/>
+          <path d="M8 21c2.6-7.4 9.6-11.4 14.8-8.8" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M9.6 25c3.4-6.8 10.2-9.4 15.4-6.6" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>
+          <circle cx="23" cy="9.6" r="2.3" fill="#fff"/>
+        </svg>
+        <span>SignBack</span>
+      </a>
+      <nav class="topnav" aria-label="Main">
+        <a href="#/build">Make a set</a>
+        <a href="#/about">How it works</a>
+        <button id="ts-toggle" class="ts-toggle" type="button" aria-label="Change text size" title="Change text size">
+          <span aria-hidden="true">Aa</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="footer">
+    <p>SignBack — built for <strong>The IRIS 5 Hackathon</strong> by Mujeok Notes. ASL recognition by the <a href="https://docs.sign-speak.com" rel="noopener">Sign-Speak API</a> (IRIS 5).</p>
+    <p class="footer-small">No accounts. No tracking. No sound needed. Your camera video goes straight to Sign-Speak only while you are signing.</p>
+  </footer>
+
+  <dialog id="demo-dialog" class="modal" aria-labelledby="demo-title">
+    <div class="modal-head">
+      <h2 id="demo-title">Signing avatar</h2>
+      <button id="demo-close" class="icon-btn" type="button" aria-label="Close">✕</button>
+    </div>
+    <video id="demo-video" controls playsinline preload="metadata"></video>
+    <div class="modal-foot">
+      <label class="slowmo"><input id="demo-slow" type="checkbox" checked> Slow motion (×0.5)</label>
+      <span id="demo-note" class="muted-small"></span>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
