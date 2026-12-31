@@ -6,6 +6,8 @@ Built for [The IRIS 5 Hackathon](https://www.sign-speak.com/hackathon) (Sign-Spe
 
 Live demo: **https://projunyoung0-dev.github.io/signback-iris5/**
 
+Demo video (1:37): **https://youtu.be/Vo9S9Wj0qdA**
+
 ---
 
 ## What it is
